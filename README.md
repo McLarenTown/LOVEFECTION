@@ -16,7 +16,10 @@
 ㅤ
 ㅤ
 
-<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled479_20261129105040.png" width="220">ㅤhhㅤ <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled482_20261129071744.png" width="400" height="1">ㅤ
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled479_20261129105040.png" width="220"> ⑅ ㅤ. 𓈒ֺּໃ༷ 
+
+ㅤ
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled482_20261129071744.png" width="300" height="1">ㅤ
 
 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled481_20261128223517.png" width="15"> 𝖶𝖾 𝖺𝗋𝖾 𝘀𝘁𝗿𝗶𝗰𝘁𝗹𝘆 $\color{#FF8000}{\text{"𝗳𝗶𝗿𝘀𝘁—𝗰𝗼𝗺𝗲 , 𝗳𝗶𝗿𝘀𝘁—𝘀𝗲𝗿𝘃𝗲"}}$, 𝗌𝗈 𝗂𝖿 𝖺 𝖼𝗁𝖺𝗋𝖺𝖼𝗍𝖾𝗋 𝗂𝗌 𝖺𝗅𝗋𝖾𝖺𝖽𝗒 𝗍𝖺𝗄𝖾𝗇 𝖻𝗒 𝗌𝗈𝗆𝖾𝗈𝗇𝖾 𝖾𝗅𝗌𝖾, 𝗉𝗅𝖾𝖺𝗌𝖾 𝖽𝗈𝗇'𝗍 𝖻𝖾 𝗎𝗉𝗌𝖾𝗍 𝗂𝖿 𝗍𝗁𝖾 𝖼𝗁𝖺𝗋𝖺𝖼𝗍𝖾𝗋 𝗂𝗌𝗇'𝗍 𝖺𝗏𝖺𝗂𝗅𝖺𝖻𝗅𝖾! 𝗣𝗶𝗰𝗸 𝗮𝗻𝗼𝘁𝗵𝗲𝗿 𝗼𝗻𝗲.
