@@ -3,9 +3,11 @@
       
 <img align="center" src="https://file.garden/aeWblX8drAn4J6VK/Untitled478_20261128170356.png" width="300">
 
+ㅤ
 
-
-|- - -|  
+<table width="85%" height="1100" align="center" border="1" bordercolor="#343943">
+<tr>
+<td align="center" valign="top">  
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled478_20261128171413.png" width="300">ㅤ
 
 ㅤ
@@ -16,5 +18,6 @@
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled478_20261128170924.png" width="150"></a>ㅤㅤㅤㅤ
 <a href="https://fly.atabook.org">
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled478_20261128171001.png" width="150"></a>
-
-|- - -|
+</td>
+</tr>
+</table>
