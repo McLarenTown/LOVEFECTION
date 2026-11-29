@@ -11,11 +11,10 @@
 <tr>
 <td align="center" valign="top">  
 
-ㅤㅤ
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled479_20261128200337.png" width="300">ㅤ
 
 ㅤ
-<img src="https://file.garden/aeWblX8drAn4J6VK/pony-town-@McLarenTown%20%E2%80%94%20l%CE%B1ndo%20%F0%9F%96%A4-dance-4-padded-16x.gif" width="127">  ㅤㅤ ㅤㅤ <img src="https://file.garden/aeWblX8drAn4J6VK/pony-town-@McLarenTown%20%E2%80%94%20l%CE%B1ndo%20%F0%9F%96%A4-dance-1-b-padded-16x.gif" width="104">
+<img src="https://file.garden/aeWblX8drAn4J6VK/pony-town-@McLarenTown%20%E2%80%94%20l%CE%B1ndo%20%F0%9F%96%A4-dance-4-padded-16x.gif" width="127">  ㅤㅤ ㅤ ㅤ   <img src="https://file.garden/aeWblX8drAn4J6VK/pony-town-@McLarenTown%20%E2%80%94%20l%CE%B1ndo%20%F0%9F%96%A4-dance-1-b-padded-16x.gif" width="104">
 
 
 <a href="https://fly.atabook.org">
