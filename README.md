@@ -8,7 +8,7 @@
  $\color{#FF8000}{\text{𝘄𝗵𝗼 𝗮𝗿𝗲 𝘄𝗲?}}$ㅤ <img align="left" src="https://file.garden/aeWblX8drAn4J6VK/here4lando-lando-norris-ezgif.com-effects.webp" width="200">
 
 ㅤ
-𝗛𝗮𝘃𝗲 𝘆𝗼𝘂 𝘀𝗲𝗲𝗻 𝗍𝗁𝖾𝗌𝖾 𝗉𝗈𝗇𝗂𝖾𝗌 *?* ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+𝗛𝗮𝘃𝗲 𝘆𝗼𝘂 𝘀𝗲𝗲𝗻 𝗍𝗁𝖾𝗌𝖾 𝗉𝗈𝗇𝗂𝖾𝗌? ㅤㅤ ㅤㅤㅤㅤㅤㅤㅤ
 <table width="85%" height="340" align="center" border="1" bordercolor="#343943">
 <tr>
 <td align="center" valign="top">  
