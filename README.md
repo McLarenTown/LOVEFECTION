@@ -5,7 +5,7 @@
 
 ㅤ
 
-<table width="85%" height="200" align="center" border="1" bordercolor="#343943">
+<table width="85%" height="340" align="center" border="1" bordercolor="#343943">
 <tr>
 <td align="center" valign="top">  
 ㅤ
