@@ -5,7 +5,7 @@
 
 ㅤ
 
-<img align="left" src="https://file.garden/aeWblX8drAn4J6VK/here4lando-lando-norris-ezgif.com-effects.webp" width="200">
+ㅤ <img align="left" src="https://file.garden/aeWblX8drAn4J6VK/here4lando-lando-norris-ezgif.com-effects.webp" width="200">
 
 ㅤ
 
