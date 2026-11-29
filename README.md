@@ -11,7 +11,7 @@
  
  <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled481_20261128223542.png" width="15"> 𝗧𝘄𝗼 𝗰𝗵𝗮𝗿𝗮𝗰𝘁𝗲𝗿𝘀 — 𝖠 𝗌𝗂𝗇𝗀𝗅𝖾 𝗎𝗌𝖾𝗋? 𝗡𝗼𝘁 𝖺𝗅𝗅𝗈𝗐𝖾𝖽! 𝟣𝟢 𝗌𝖾𝖼𝗈𝗇𝖽𝗌 $\color{#FF8000}{\text{𝗽𝗲𝗻𝗮𝗹𝘁𝘆}}$! 𝖤𝗏𝖾𝗋𝗒𝗈𝗇𝖾 𝗂𝗌 𝖾𝗇𝗍𝗂𝗍𝗅𝖾𝖽 𝗍𝗈 𝗈𝗇𝗅𝗒 𝗈𝗇𝖾 𝖼𝗁𝖺𝗋𝖺𝖼𝗍𝖾𝗋 𝗽𝗲𝗿 𝘂𝘀𝗲𝗿.
 
- <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled481_20261128223517.png" width="15"> <ins>𝗗𝗼𝗻'𝘁</ins> 𝘂𝘀𝗲 $\color{#FF8000}{\text{@}}$ 𝗐𝗁𝖾𝗇 𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝗂𝗇𝗀, 𝗂𝗍 𝗐𝗂𝗅𝗅 𝗆𝖺𝗄𝖾 𝗒𝗈𝗎𝗋 𝗋𝖾𝗊𝗎𝖾𝗌𝗍 𝗗𝗡𝗙 𝖿𝗋𝗈𝗆 𝗍𝗁𝖾 𝗋𝖺𝖼𝖾. 
+ <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled481_20261128223517.png" width="15"> <ins>𝗗𝗼𝗻'𝘁</ins> 𝘂𝘀𝗲 $\color{#FF8000}{\text{@}}$ 𝗐𝗁𝖾𝗇 𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝗂𝗇𝗀, 𝗂𝗍 𝗐𝗂𝗅𝗅 𝗆𝖺𝗄𝖾 𝗒𝗈𝗎𝗋 𝗋𝖾𝗊𝗎𝖾𝗌𝗍 𝗻𝗼𝘁 𝗾𝘂𝗮𝗹𝗶𝗳𝘆 𝖿𝗈𝗋 𝗍𝗁𝖾 𝗋𝖺𝖼𝖾. 
  ㅤㅤ ㅤㅤㅤㅤㅤㅤㅤ
 <table width="85%" height="340" align="center" border="1" bordercolor="#ffffff">
 <tr>
