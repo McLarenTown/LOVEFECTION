@@ -5,11 +5,9 @@
 
 ㅤ
 
-  $\color{#FF8000}{\text{𝘄𝗵𝗼 𝗮𝗿𝗲 𝘄𝗲?}}$ㅤ <img align="left" src="https://file.garden/aeWblX8drAn4J6VK/here4lando-lando-norris-ezgif.com-effects.webp" width="200">
-
-
-𝗛𝗮𝘃𝗲 𝘆𝗼𝘂 𝘀𝗲𝗲𝗻 𝗍𝗁𝖾𝗌𝖾 𝗉𝗈𝗇𝗂𝖾𝗌? ㅤㅤ ㅤㅤㅤㅤㅤㅤㅤ
-<table width="85%" height="340" align="center" border="1" bordercolor="#343943">
+ <img align="left" src="https://file.garden/aeWblX8drAn4J6VK/here4lando-lando-norris-ezgif.com-effects.webp" width="200"> 𝗐𝖾 𝖺𝗋𝖾 𝖺 𝖿𝖺𝗇-𝗋𝗎𝗇 𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝗂𝗈𝗇 𝖺𝖼𝖼𝗈𝗎𝗇𝗍 𝗐𝗂𝗍𝗁 𝖺 𝗍𝗈𝗎𝖼𝗁 𝗈𝖿 𝗌𝗐𝖾𝖾𝗍 
+  ㅤㅤ ㅤㅤㅤㅤㅤㅤㅤ
+<table width="85%" height="340" align="center" border="1" bordercolor="#ffffff">
 <tr>
 <td align="center" valign="top">  
 
