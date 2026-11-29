@@ -4,7 +4,7 @@
 <img align="center" src="https://file.garden/aeWblX8drAn4J6VK/Untitled478_20261128170356.png" width="300">
 
 ㅤ
-
+𝖶𝖾 𝖺𝗋𝖾 𝖺 𝖿𝖺𝗇-𝗋𝗎𝗇
 <table width="85%" height="340" align="center" border="1" bordercolor="#343943">
 <tr>
 <td align="center" valign="top">  
