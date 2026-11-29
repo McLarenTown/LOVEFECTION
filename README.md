@@ -5,7 +5,7 @@
 
 ㅤ
 
- <img align="left" src="https://file.garden/aeWblX8drAn4J6VK/here4lando-lando-norris-ezgif.com-effects.webp" width="200"> 𝗐𝖾 𝖺𝗋𝖾 𝖺 𝖿𝖺𝗇-𝗋𝗎𝗇 𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝗂𝗈𝗇 𝖺𝖼𝖼𝗈𝗎𝗇𝗍 𝗐𝗂𝗍𝗁 𝖺 𝗍𝗈𝗎𝖼𝗁 𝗈𝖿 𝗌𝗐𝖾𝖾𝗍 
+ <img align="left" src="https://file.garden/aeWblX8drAn4J6VK/here4lando-lando-norris-ezgif.com-effects.webp" width="200"> $\color{#FF8000}{\text{𝗛𝗲𝗹𝗹𝗼!}}$ 𝖶𝖾 𝖺𝗋𝖾 𝖺 𝖥𝗈𝗋𝗆𝗎𝗅𝖺 𝟣-𝗍𝗁𝖾𝗆𝖾𝖽 𝖿𝖺𝗇 𝖺𝖼𝖼𝗈𝗎𝗇𝗍 𝖿𝗈𝖼𝗎𝗌𝖾𝖽 𝗈𝗇 **𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝗂𝗈𝗇𝗌**, **𝖼𝖺𝗆𝖺𝗋𝖺𝖽𝖾𝗋𝗂𝖾**, 𝖺𝗇𝖽 𝖺 **𝗌𝗐𝖾𝖾𝗍 𝗍𝗈𝗎𝖼𝗁 𝗈𝖿 𝖿𝗋𝗂𝖾𝗇𝖽𝗅𝗒 𝖺𝖿𝖿𝖾𝖼𝗍𝗂𝗈𝗇**. 𝖳𝗁𝗂𝗌 𝖺𝖼𝖼𝗈𝗎𝗇𝗍 𝗐𝖺𝗌 𝖼𝗋𝖾𝖺𝗍𝖾𝖽 𝗉𝗋𝗂𝗆𝖺𝗋𝗂𝗅𝗒 𝖿𝗈𝗋 𝖿𝗎𝗇 ~ 𝗍𝗈 𝖻𝗋𝗂𝗇𝗀 𝖿𝖺𝗇𝗌 𝗍𝗈𝗀𝖾𝗍𝗁𝖾𝗋 𝖺𝗇𝖽 𝗌𝗁𝗈𝗐 𝖺𝗉𝗉𝗋𝖾𝖼𝗂𝖺𝗍𝗂𝗈𝗇 𝖿𝗈𝗋 𝗍𝗁𝗈𝗌𝖾 𝗐𝗁𝗈 𝖺𝗋𝖾 𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝖾𝖽.
   ㅤㅤ ㅤㅤㅤㅤㅤㅤㅤ
 <table width="85%" height="340" align="center" border="1" bordercolor="#ffffff">
 <tr>
